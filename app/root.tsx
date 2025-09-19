@@ -21,6 +21,12 @@ export const links: Route.LinksFunction = () => [
     rel: "stylesheet",
     href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
   },
+  {
+    rel: "preload",
+    href: "/assets/fonts/InterVariable.woff2",
+    as: "font",
+    type: "font/woff2",
+  },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
@@ -32,10 +38,18 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body>
+      <body className="text-headline bg-background font-sans antialiased">
         {children}
         <ScrollRestoration />
         <Scripts />
+
+        <script src="/assets/js/gsap.min.js"></script>
+        <script src="/assets/js/ScrollToPlugin.min.js"></script>
+        {/* <script src="/assets/js/SplitText.min.js"></script> */}
+        <script src="/assets/js/TextPlugin.min.js"></script>
+        <script src="/assets/js/Draggable.min.js"></script>
+        <script src="/assets/js/InertiaPlugin.min.js"></script>
+        <script src="/assets/js/lottie.min.js"></script>
       </body>
     </html>
   );
