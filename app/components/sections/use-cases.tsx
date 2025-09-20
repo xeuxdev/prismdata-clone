@@ -520,9 +520,9 @@ export function UseCasesSection() {
                             >
                               <title>Exclamation icon</title>
                               <path
-                                fill-rule="evenodd"
+                                fillRule="evenodd"
                                 d="M6.7 2.25c.58-1 2.02-1 2.6 0l5.2 9a1.5 1.5 0 0 1-1.3 2.25H2.8a1.5 1.5 0 0 1-1.3-2.25l5.2-9ZM8 4a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
-                                clip-rule="evenodd"
+                                clipRule="evenodd"
                               ></path>
                             </svg>
                             <div className="font-medium">
@@ -750,9 +750,9 @@ export function UseCasesSection() {
                         >
                           <title>Exclamation icon</title>
                           <path
-                            fill-rule="evenodd"
+                            fillRule="evenodd"
                             d="M6.7 2.25c.58-1 2.02-1 2.6 0l5.2 9a1.5 1.5 0 0 1-1.3 2.25H2.8a1.5 1.5 0 0 1-1.3-2.25l5.2-9ZM8 4a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
-                            clip-rule="evenodd"
+                            clipRule="evenodd"
                           ></path>
                         </svg>
                         <div className="text-10/110 font-mono uppercase">

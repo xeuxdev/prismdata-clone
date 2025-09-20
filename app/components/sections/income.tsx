@@ -334,26 +334,26 @@ export function Income() {
                 className="w-20 h-auto mb-1"
               >
                 <path
-                  fill-opacity=".2"
+                  fillOpacity=".2"
                   d="m24 36 18.23-7.13L48 38 24 48V36Z"
                 ></path>
                 <path
-                  fill-opacity=".5"
+                  fillOpacity=".5"
                   d="M24 36 5.77 28.87 0 38l24 10V36Z"
                 ></path>
                 <path
-                  fill-opacity=".5"
+                  fillOpacity=".5"
                   d="m24 22 11.14-4.36 4.73 7.5L24 31v-9Z"
                 ></path>
                 <path d="m24 22-11.14-4.36-4.73 7.5L24 31v-9Z"></path>
-                <path fill-opacity=".2" d="m24 0 8.7 13.78L24 17V0Z"></path>
-                <path fill-opacity=".5" d="m24 0-8.7 13.78L24 17V0Z"></path>
+                <path fillOpacity=".2" d="m24 0 8.7 13.78L24 17V0Z"></path>
+                <path fillOpacity=".5" d="m24 0-8.7 13.78L24 17V0Z"></path>
                 <path
-                  fill-opacity=".1"
+                  fillOpacity=".1"
                   d="M11.82 26.5 24 31l12.18-4.5 6.05 2.37L24 36 5.77 28.87l6.05-2.37Z"
                 ></path>
                 <path
-                  fill-opacity=".1"
+                  fillOpacity=".1"
                   d="M19.11 15.2 24 17l4.89-1.8 6.25 2.44L24 22l-11.14-4.36 6.25-2.45Z"
                 ></path>
               </svg>
@@ -391,9 +391,9 @@ export function Income() {
                 >
                   <title>Chevron right icon</title>
                   <path
-                    fill-rule="evenodd"
+                    fillRule="evenodd"
                     d="M6.22 4.22a.75.75 0 0 1 1.06 0l3.25 3.25a.75.75 0 0 1 0 1.06l-3.25 3.25a.75.75 0 0 1-1.06-1.06L8.94 8 6.22 5.28a.75.75 0 0 1 0-1.06Z"
-                    clip-rule="evenodd"
+                    clipRule="evenodd"
                   ></path>
                 </svg>
               </div>

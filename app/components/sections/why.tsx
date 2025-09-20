@@ -212,9 +212,9 @@ export function WhySection() {
                         <title>Lock icon</title>
                         <path d="M5.69 11.69a1.5 1.5 0 0 1 1.06-.44h10.5a1.5 1.5 0 0 1 1.5 1.5v6.75a1.5 1.5 0 0 1-1.5 1.5H6.75a1.5 1.5 0 0 1-1.5-1.5v-6.75c0-.4.16-.78.44-1.06Zm2.56-4.94v3h7.5v-3a3.75 3.75 0 0 0-7.5 0Z"></path>
                         <path
-                          fill-rule="evenodd"
+                          fillRule="evenodd"
                           d="M24 0H0v24h24V0ZM12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3A5.25 5.25 0 0 0 12 1.5Z"
-                          clip-rule="evenodd"
+                          clipRule="evenodd"
                         ></path>
                       </svg>
                     </div>
